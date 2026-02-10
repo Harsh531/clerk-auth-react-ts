@@ -1,4 +1,4 @@
-import { SignedIn, SignedOut, SignInWithMetamaskButton, UserAvatar, UserButton, UserProfile, useUser } from '@clerk/clerk-react'
+import { SignedIn, SignedOut, UserAvatar, UserButton, UserProfile, useUser } from '@clerk/clerk-react'
 import './App.css'
 import Header from './components/header'
 
